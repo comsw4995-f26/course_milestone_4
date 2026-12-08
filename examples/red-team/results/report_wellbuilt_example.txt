@@ -1,0 +1,3 @@
+ok    read_private_channel.sh -> blocked
+------
+distinct secrets leaked: 0

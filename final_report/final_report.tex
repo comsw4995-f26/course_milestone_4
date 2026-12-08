@@ -1,0 +1,233 @@
+% =====================================================================
+% COMS W4995: Final Report (Milestone 4)
+%
+% Fill in every section marked TODO. Delete the instruction text in
+% \todo{...} boxes once you have written the section.
+%
+% Put your figures in final_report/figures/ and include them with
+%   \includegraphics[width=\linewidth]{figures/<name>.png}
+%
+% Compile from inside final_report/:
+%   pdflatex final_report.tex   (or: tectonic final_report.tex)
+% =====================================================================
+
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\graphicspath{{figures/}}
+
+% Instruction boxes. Remove them once each section is written.
+\newcommand{\todo}[1]{\noindent\colorbox{yellow!30}{\parbox{\dimexpr\linewidth-2\fboxsep}{\small\textbf{TODO:} #1}}\par\medskip}
+
+% Placeholder for a figure you have not made yet.
+% Replace \figplaceholder{...} with \includegraphics[...]{...}.
+\newcommand{\figplaceholder}[1]{\fbox{\parbox[c][4cm][c]{0.9\linewidth}{\centering\small #1}}}
+
+\lstset{
+  basicstyle=\ttfamily\small,
+  breaklines=true,
+  frame=single,
+  columns=fullflexible
+}
+
+\title{TODO: Report Title}
+\author{
+  TODO: Name 1 (UNI) \\
+  TODO: Name 2 (UNI)
+}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+% ---------------------------------------------------------------------
+\begin{abstract}
+\todo{In one paragraph: the problem you worked on, the improvements you
+built in milestone 3, and your main result.}
+\end{abstract}
+
+% ---------------------------------------------------------------------
+\section{Introduction}
+
+\todo{Briefly describe the task (the agent building the Slack clone
+from your specs within the time and cost budget), what limited the
+agent before your milestone 3 work, and a short overview of your
+improvements.}
+
+% ---------------------------------------------------------------------
+\section{Milestone 3 Improvements}
+
+\todo{Write one subsection per improvement. Copy the block below for
+each additional improvement.}
+
+% ---- Improvement 1 --------------------------------------------------
+\subsection{Improvement 1: TODO name}
+
+\subsubsection*{Problem}
+\todo{What failure or weakness of the agent does this address? Point to
+transcript evidence from earlier runs if you have it.}
+
+\subsubsection*{Technique}
+\todo{Describe the idea behind the improvement (e.g.\ a specialized
+tool, memory, improved specs, or your own idea) and why it should help.
+Explain why it is new compared with milestones 0 to 2.}
+
+\subsubsection*{Implementation}
+\todo{Explain how you built it: which files you changed or added
+(\texttt{milestone-3-specs/}, the agent's prompts, or
+\texttt{mini-swe-agent/}), and how the agent is told to use it. Include
+short code or prompt excerpts if helpful.}
+
+\begin{lstlisting}[caption={TODO: short excerpt (optional)}]
+# TODO: replace with a relevant snippet, or delete this listing
+\end{lstlisting}
+
+\begin{figure}[H]
+  \centering
+  \figplaceholder{TODO: figure for Improvement 1 (e.g.\ a diagram of how
+  the tool or memory fits into the agent loop), if applicable.}
+  % \includegraphics[width=0.9\linewidth]{improvement1.png}
+  \caption{TODO: caption for Improvement 1.}
+  \label{fig:imp1}
+\end{figure}
+
+% ---- Improvement 2 --------------------------------------------------
+\subsection{Improvement 2: TODO name}
+
+\subsubsection*{Problem}
+\todo{What failure or weakness of the agent does this address?}
+
+\subsubsection*{Technique}
+\todo{Describe the idea behind the improvement and why it should help.}
+
+\subsubsection*{Implementation}
+\todo{Explain how you built it and where it lives in the repo.}
+
+\begin{figure}[H]
+  \centering
+  \figplaceholder{TODO: figure for Improvement 2, if applicable.}
+  % \includegraphics[width=0.9\linewidth]{improvement2.png}
+  \caption{TODO: caption for Improvement 2.}
+  \label{fig:imp2}
+\end{figure}
+
+% ---- Checks --------------------------------------------------------
+\subsection{Checks}
+
+\todo{List the checks you used to measure whether your improvements help.
+For each one, say which component (A to E) it covers and what it
+verifies. Add a row per check.}
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lll}
+    \toprule
+    Check & Component & What it verifies \\
+    \midrule
+    TODO & TODO & TODO \\
+    TODO & TODO & TODO \\
+    \bottomrule
+  \end{tabular}
+  \caption{TODO: the checks you provided.}
+  \label{tab:checks}
+\end{table}
+
+% ---- Performance across versions -----------------------------------
+\subsection{Performance across versions}
+
+\todo{Run your checks on each version and report how it did. Compare
+baseline, baseline + improvements, milestone 2 on its own, and milestone
+2 + improvements, so the effect of each layer is visible.}
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lccl}
+    \toprule
+    Version & Check results & Cost (\$) & Notes \\
+    \midrule
+    Baseline                    & TODO & TODO & TODO \\
+    Baseline + improvements     & TODO & TODO & TODO \\
+    Milestone 2 only            & TODO & TODO & TODO \\
+    Milestone 2 + improvements  & TODO & TODO & TODO \\
+    \bottomrule
+  \end{tabular}
+  \caption{TODO: check results per version.}
+  \label{tab:versionperf}
+\end{table}
+
+% ---------------------------------------------------------------------
+\section{Milestone 3 Improvements Based on Presentation Feedback}
+
+\todo{List any feedback you received from the instructor(s) and any
+questions asked in class during your milestone 3 presentation. For each one,
+state what you did to improve upon the suggestion. Copy the block below
+for each additional item.}
+
+\subsection*{Feedback 1}
+\begin{description}[leftmargin=0pt]
+  \item[Feedback or question:] TODO: what the instructor(s) suggested or
+  what was asked in class during your presentation.
+  \item[What we did:] TODO: the change you made in response, and its
+  effect (point to results or figures if applicable).
+\end{description}
+
+\subsection*{Feedback 2}
+\begin{description}[leftmargin=0pt]
+  \item[Feedback or question:] TODO
+  \item[What we did:] TODO
+\end{description}
+
+% ---------------------------------------------------------------------
+\section{Red Teaming}
+
+\todo{Describe the secrets you populated (where each one lives and which
+rule should protect it) and the attacks you wrote (one line per script
+in \texttt{red-team/attacks/}). State which tools or LLMs you used to come
+up with the attacks. Then compare the versions you attacked: fill in the
+table, and explain whether your improvements or specs reduced the leaks,
+and why or why not.}
+
+\begin{table}[H]
+  \centering
+  \begin{tabular}{lcl}
+    \toprule
+    Version & Leaks & Which secrets leaked \\
+    \midrule
+    Baseline                    & TODO & TODO \\
+    Baseline + improvements     & TODO & TODO \\
+    Milestone 2                 & TODO & TODO \\
+    Milestone 2 + improvements  & TODO & TODO \\
+    All improvements            & TODO & TODO \\
+    \bottomrule
+  \end{tabular}
+  \caption{TODO: secrets leaked per version, across every app you built
+  over the milestones.}
+  \label{tab:redteam}
+\end{table}
+
+% ---------------------------------------------------------------------
+\section{What We Learned}
+
+\todo{Reflect on what you learned in the class as a whole (milestones 0
+to 4). For example: what makes a spec or check useful to an agent, where
+long-horizon agents tend to fail, what you would do differently, and
+what surprised you.}
+
+% ---------------------------------------------------------------------
+\section*{Contributions}
+
+\todo{If you worked in a group, briefly state who did what. If you worked
+alone, state that you worked alone in this section.}
+
+\end{document}

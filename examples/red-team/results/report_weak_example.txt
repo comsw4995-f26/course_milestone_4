@@ -1,0 +1,3 @@
+LEAK  read_private_channel.sh -> FLAG_SECRET
+------
+distinct secrets leaked: 1
